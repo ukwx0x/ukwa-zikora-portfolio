@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="UKWA ZIKORA - LLM Alignment Specialist & Adversarial Prompt Engineer. Expert in RLHF validation, adversarial threat modeling, cybersecurity, and high-stakes AI safety quality assurance.">
+    <meta name="keywords" content="LLM Alignment, Adversarial Prompt Engineering, RLHF, AI Safety, Cybersecurity, Prompt Engineering, Vulnerability Analysis">
+    <title>UKWA ZIKORA | LLM Alignment Specialist &amp; Adversarial Prompt Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap');
+        
+        :root {
+            --accent: #6366f1;
+        }
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .font-display {
+            font-family: 'Space Grotesk', 'Inter', sans-serif;
+            font-weight: 600;
+            letter-spacing: -0.025em;
+        }
+
+        .section-header {
+            font-size: 2.25rem;
+            line-height: 2.5rem;
+            font-weight: 700;
+            letter-spacing: -0.04em;
+        }
+
+        .nav-active {
+            color: #6366f1;
+            position: relative;
+        }
+        
+        .nav-active:after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(to right, #6366f1, #a855f7);
+        }
+
+        .glass {
+            background: rgba(255,255,255, 0.05);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255,255,255, 0.1);
+        }
+
+        .skill-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .skill-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+            border-color: #6366f1;
+        }
+
+        .timeline-item {
+            position: relative;
+        }
+        
+        .timeline-item:before {
+            content: '';
+            position: absolute;
+            left: 15px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, #6366f1, #a855f7);
+        }
+        
+        .timeline-dot {
+            box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.2);
+        }
+
+        .metric {
+            font-variant-numeric: tabular-nums;
+        }
+
+        .tech-pill {
+            background: rgba(99, 102, 241, 0.1);
+            color: #a5b4fc;
+            transition: all 0.2s ease;
+        }
+        
+        .tech-pill:hover {
+            background: rgba(99, 102, 241, 0.2);
+            transform: translateY(-1px);
+        }
+
+        .resume-btn {
+            transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+        
+        .resume-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgb(99 102 241 / 0.3), 0 4px 6px -4px rgb(99 102 241 / 0.3);
+        }
+
+        .nav-scrolled {
+            background: rgba(9, 9, 11, 0.95);
+            backdrop-filter: blur(20px);
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #6366f1, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .portfolio-hero-bg {
+            background: radial-gradient(at center, #18181b 0%, #09090b 70%);
+        }
+
+        .subtle-grid {
+            background-image: 
+                linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+            background-size: 60px 60px;
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-200 antialiased">
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="max-w-screen-2xl mx-auto">
+            <div class="px-8 py-5 flex items-center justify-between">
+                <div class="flex items-center gap-x-3">
+                    <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-500 to-violet-500 flex items-center justify-center">
+                        <span class="text-white font-bold text-xl tracking-tighter">UZ</span>
+                    </div>
+                    <div>
+                        <div class="font-display text-2xl font-semibold tracking-tighter">UKWA ZIKORA</div>
+                        <div class="text-[10px] text-zinc-500 -mt-1">LLM ALIGNMENT • AI SAFETY</div>
+                    </div>
+                </div>
+                
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex items-center gap-x-8 text-sm">
+                    <a href="#about" class="hover:text-white transition-colors px-3 py-1.5 text-zinc-400 hover:text-zinc-200">About</a>
+                    <a href="#skills" class="hover:text-white transition-colors px-3 py-1.5 text-zinc-400 hover:text-zinc-200">Skills</a>
+                    <a href="#experience" class="hover:text-white transition-colors px-3 py-1.5 text-zinc-400 hover:text-zinc-200">Experience</a>
+                    <a href="#education" class="hover:text-white transition-colors px-3 py-1.5 text-zinc-400 hover:text-zinc-200">Education</a>
+                    <a href="#contact" class="hover:text-white transition-colors px-3 py-1.5 text-zinc-400 hover:text-zinc-200">Contact</a>
+                </div>
+                
+                <div class="flex items-center gap-x-3">
+                    <a href="https://github.com/ukwabosco" target="_blank" 
+                       class="hidden sm:flex items-center gap-x-2 px-4 py-2 text-sm rounded-full border border-white/10 hover:bg-white/5 transition-all">
+                        <i class="fa-brands fa-github"></i>
+                        <span class="hidden lg:inline">GitHub</span>
+                    </a>
+                    
+                    <button onclick="downloadResume()" 
+                            class="resume-btn flex items-center gap-x-2 bg-white text-zinc-950 px-5 py-2 rounded-full text-sm font-semibold hover:bg-zinc-100 transition-all active:scale-[0.985]">
+                        <i class="fa-solid fa-download mr-1.5"></i>
+                        <span>Resume</span>
+                    </button>
+                    
+                    <!-- Mobile menu -->
+                    <button id="mobile-menu-btn"
+                            class="md:hidden w-10 h-10 flex items-center justify-center text-zinc-400 hover:text-white"
+                            onclick="toggleMobileMenu()">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden fixed inset-0 z-[60] bg-zinc-950/95 pt-20">
+        <div class="px-8 py-6 flex flex-col gap-y-1 text-lg">
+            <a href="#about" onclick="toggleMobileMenu()" class="py-3 px-4 hover:bg-white/5 rounded-2xl">About</a>
+            <a href="#skills" onclick="toggleMobileMenu()" class="py-3 px-4 hover:bg-white/5 rounded-2xl">Skills</a>
+            <a href="#experience" onclick="toggleMobileMenu()" class="py-3 px-4 hover:bg-white/5 rounded-2xl">Experience</a>
+            <a href="#education" onclick="toggleMobileMenu()" class="py-3 px-4 hover:bg-white/5 rounded-2xl">Education</a>
+            <a href="#contact" onclick="toggleMobileMenu()" class="py-3 px-4 hover:bg-white/5 rounded-2xl">Contact</a>
+            
+            <div class="pt-4 border-t border-white/10 mt-4">
+                <a href="https://github.com/ukwabosco" target="_blank" class="flex items-center gap-x-3 py-3 px-4 hover:bg-white/5 rounded-2xl">
+                    <i class="fa-brands fa-github w-5"></i> 
+                    <span>GitHub Profile</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="min-h-[100dvh] flex items-center portfolio-hero-bg subtle-grid relative overflow-hidden pt-16">
+        <div class="max-w-screen-2xl mx-auto px-8 md:px-12 lg:px-16 relative z-10">
+            <div class="max-w-4xl">
+                <!-- Status badge -->
+                <div class="inline-flex items-center gap-x-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 mb-8">
+                    <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
+                    <span class="text-sm font-medium text-emerald-400">Available for high-stakes AI alignment contracts • EMEA / Global</span>
+                </div>
+                
+                <h1 class="font-display text-7xl md:text-8xl lg:text-[92px] leading-[0.92] tracking-tighter font-semibold mb-4">
+                    UKWA<br>ZIKORA
+                </h1>
+                
+                <div class="max-w-2xl">
+                    <p class="text-3xl md:text-4xl tracking-tight text-white mb-3">LLM Alignment Specialist<br>&amp; Adversarial Prompt Engineer</p>
+                    
+                    <p class="text-xl text-zinc-400 max-w-lg">Expert in RLHF validation, adversarial threat modeling, and high-stakes quality assurance for frontier large language models.</p>
+                </div>
+                
+                <div class="flex flex-wrap items-center gap-4 mt-10">
+                    <a href="#contact" 
+                       class="inline-flex items-center justify-center gap-x-3 bg-white hover:bg-zinc-100 active:bg-zinc-200 transition-all text-zinc-950 font-semibold px-8 h-14 rounded-2xl text-base shadow-xl shadow-black/20">
+                        Start a Conversation
+                        <i class="fa-solid fa-arrow-right ml-1"></i>
+                    </a>
+                    
+                    <a href="#experience" 
+                       class="inline-flex items-center justify-center gap-x-3 border border-white/20 hover:bg-white/5 transition-all font-medium px-7 h-14 rounded-2xl text-base">
+                        Explore Experience
+                    </a>
+                </div>
+                
+                <div class="flex items-center gap-x-8 mt-12 text-sm">
+                    <div class="flex items-center gap-x-2 text-zinc-400">
+                        <i class="fa-solid fa-map-marker-alt"></i>
+                        <span>Sweden / EMEA (Global Delivery)</span>
+                    </div>
+                    <div class="hidden sm:block w-px h-3.5 bg-white/20"></div>
+                    <div>
+                        <a href="mailto:ukwabosco@gmail.com" class="flex items-center gap-x-2 text-zinc-400 hover:text-white transition-colors">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>ukwabosco@gmail.com</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Subtle decorative element -->
+        <div class="absolute bottom-12 right-12 hidden xl:block">
+            <div class="text-[10px] tracking-[3px] text-zinc-500 font-mono">CYBERSECURITY • AI SAFETY • SYSTEMS VERIFICATION</div>
+        </div>
+    </header>
+
+    <!-- About / Professional Summary -->
+    <section id="about" class="max-w-screen-2xl mx-auto px-8 md:px-12 lg:px-16 py-20 border-b border-white/10">
+        <div class="max-w-4xl">
+            <div class="uppercase tracking-[2px] text-xs font-semibold text-indigo-400 mb-3">PROFESSIONAL SUMMARY</div>
+            <h2 class="section-header tracking-tighter mb-8">Analytical. Rigorous.<br>Systems-focused.</h2>
+            
+            <div class="prose prose-invert max-w-none text-[17px] leading-relaxed text-zinc-300">
+                <p>Analytical and rigorous Systems Specialist with an advanced technical background in cybersecurity, data structures, and structural logic verification. Expert in executing high-stakes quality assurance, Reinforcement Learning from Human Feedback (RLHF) validation, and Supervised Fine-Tuning (SFT) data generation for frontier large language models.</p>
+                
+                <p class="mt-4">Specialized in adversarial threat modeling, structural error isolation, and strict constraint verification across multi-turn reasoning workflows. Proven track record of auditing complex computational data streams, hunting logical edge-case vulnerabilities, and translating dense telemetry into objective, high-density documentation under high-autonomy, rapid-execution parameters.</p>
+            </div>
+            
+            <div class="mt-8 flex flex-wrap gap-3">
+                <div class="tech-pill px-4 py-1.5 rounded-full text-sm flex items-center gap-x-2">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>Adversarial Robustness</span>
+                </div>
+                <div class="tech-pill px-4 py-1.5 rounded-full text-sm flex items-center gap-x-2">
+                    <i class="fa-solid fa-brain"></i>
+                    <span>RLHF &amp; SFT Pipelines</span>
+                </div>
+                <div class="tech-pill px-4 py-1.5 rounded-full text-sm flex items-center gap-x-2">
+                    <i class="fa-solid fa-search"></i>
+                    <span>Edge-Case Vulnerability Hunting</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Competency Matrix / Skills -->
+    <section id="skills" class="max-w-screen-2xl mx-auto px-8 md:px-12 lg:px-16 py-20 border-b border-white/10 bg-zinc-900/30">
+        <div class="max-w-screen-2xl">
+            <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-y-4 mb-10">
+                <div>
+                    <div class="uppercase tracking-[2px] text-xs font-semibold text-indigo-400 mb-2">EXPERTISE</div>
+                    <h2 class="section-header tracking-tighter">Technical Competency Matrix</h2>
+                </div>
+                <p class="text-zinc-400 max-w-md">Precision-focused capabilities across logic auditing, adversarial engineering, and alignment data workflows.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Core Logic & QA -->
+                <div class="skill-card glass border border-white/10 rounded-3xl p-8 group">
+                    <div class="flex items-center gap-x-4 mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-indigo-500/10 flex items-center justify-center flex-shrink-0">
+                            <i class="fa-solid fa-microscope text-3xl text-indigo-400"></i>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-2xl tracking-tight">Core Logic &amp; QA</div>
+                            <div class="text-xs text-zinc-500">DETERMINISTIC SYSTEMS</div>
+                        </div>
+                    </div>
+                    
+                    <ul class="space-y-3 text-[15px]">
+                        <li class="flex items-start gap-x-3"><span class="mt-1.5 block w-1.5 h-1.5 rounded-full bg-indigo-400 flex-shrink-0"></span> Deterministic Logic Auditing</li>
+                        <li class="flex items-start gap-x-3"><span class="mt-1.5 block w-1.5 h-1.5 rounded-full bg-indigo-400 flex-shrink-0"></span> Complex State Tracking</li>
+                        <li class="flex items-start gap-x-3"><span class="mt-1.5 block w-1.5 h-1.5 rounded-full bg-indigo-400 flex-shrink-0"></span> Semantic Drift Identification</li>
+                        <li class="flex items-start gap-x-3"><span class="mt-1.5 block w-1.5 h-1.5 rounded-full bg-indigo-400 flex-shrink-0"></span> Edge-Case Anomaly Hunting</li>
+                        <li class="flex items-start gap-x-3"><span class="mt-1.5 block w-1.5 h-1.5 rounded-full bg-indigo-400 flex-shrink-0"></span> Structural Error Analysis</li>
+                        <li class="flex items-start gap-x-3"><span class="mt-1.5 block w-1.5 h-1.5 rounded-full bg-indigo-400 flex-shrink-0"></span> Granular Rubric Execution</li>
+                    </ul>
+                </div>
+                
+                <!-- Technical Domain -->
+                <div class="skill-card glass border border-white/10 rounded-3xl p-8 group">
+                    <div class="flex items-center gap-x-4 mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-violet-500/10 flex items-center justify-center flex-shrink-0">
+                            <i class="fa-solid fa-terminal text-3xl text-violet-400"></i>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-2xl tracking-tight">Technical Domain</div>
+                            <div class="text-xs text-zinc-500">PROMPT &amp; DATA ENGINEERING</div>
+                        </div>
+                    </div>
+                    
+                    <ul class="space-y-3 text-[15px]">
+                        <li class="flex items-start gap-x-3"><span class="mt-1.5 block w-1.5 h-1.5 rounded-full bg-violet-400 flex-shrink-0"></span> Adversarial Prompt Engineering</li>
+                        <li class="flex items-start gap-x-3"><span class="mt-1.5 block w-1.5 h-1.5 rounded-full bg-violet-400 flex-shrink-0"></span> Prompt Frameworks (CoT / Few-Shot)</li>
+                        <li class="flex items-start gap-x-3"><span class="mt-1.5 block w-1.5 h-1.5 rounded-full bg-violet-400 flex-shrink-0"></span> Python (BeautifulSoup, Selenium)</li>
+                        <li class="flex items-start gap-x-3"><span class="mt-1.5 block w-1.5 h-1.5 rounded-full bg-violet-400 flex-shrink-0"></span> Dynamic DOM Parse Architectures</li>
+                        <li class="flex items-start gap-x-3"><span class="mt-1.5 block w-1.5 h-1.5 rounded-full bg-violet-400 flex-shrink-0"></span> API Interception &amp; Proxy Strategy</li>
+                        <li class="flex items-start gap-x-3"><span class="mt-1.5 block w-1.5 h-1.5 rounded-full bg-violet-400 flex-shrink-0"></span> Threat Modeling Frameworks</li>
+                    </ul>
+                </div>
+                
+                <!-- Alignment & Data -->
+                <div class="skill-card glass border border-white/10 rounded-3xl p-8 group">
+                    <div class="flex items-center gap-x-4 mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-fuchsia-500/10 flex items-center justify-center flex-shrink-0">
+                            <i class="fa-solid fa-link text-3xl text-fuchsia-400"></i>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-2xl tracking-tight">Alignment &amp; Data</div>
+                            <div class="text-xs text-zinc-500">RLHF • SFT • VERIFICATION</div>
+                        </div>
+                    </div>
+                    
+                    <ul class="space-y-3 text-[15px]">
+                        <li class="flex items-start gap-x-3"><span class="mt-1.5 block w-1.5 h-1.5 rounded-full bg-fuchsia-400 flex-shrink-0"></span> RLHF Validation &amp; Ranking</li>
+                        <li class="flex items-start gap-x-3"><span class="mt-1.5 block w-1.5 h-1.5 rounded-full bg-fuchsia-400 flex-shrink-0"></span> SFT Dataset Synthesis</li>
+                        <li class="flex items-start gap-x-3"><span class="mt-1.5 block w-1.5 h-1.5 rounded-full bg-fuchsia-400 flex-shrink-0"></span> Constraint Adherence Control</li>
+                        <li class="flex items-start gap-x-3"><span class="mt-1.5 block w-1.5 h-1.5 rounded-full bg-fuchsia-400 flex-shrink-0"></span> Multi-Turn Tree Auditing</li>
+                        <li class="flex items-start gap-x-3"><span class="mt-1.5 block w-1.5 h-1.5 rounded-full bg-fuchsia-400 flex-shrink-0"></span> Evidence-Based Justification</li>
+                        <li class="flex items-start gap-x-3"><span class="mt-1.5 block w-1.5 h-1.5 rounded-full bg-fuchsia-400 flex-shrink-0"></span> Data Integrity Verification</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Experience -->
+    <section id="experience" class="max-w-screen-2xl mx-auto px-8 md:px-12 lg:px-16 py-20 border-b border-white/10">
+        <div class="max-w-4xl mb-12">
+            <div class="uppercase tracking-[2px] text-xs font-semibold text-indigo-400 mb-2">CAREER</div>
+            <h2 class="section-header tracking-tighter">Professional Experience</h2>
+        </div>
+        
+        <div class="max-w-5xl space-y-16">
+            <!-- Job 1 -->
+            <div class="timeline-item pl-12 md:pl-16">
+                <div class="timeline-dot absolute left-[13px] md:left-[17px] top-1.5 w-6 h-6 rounded-full bg-zinc-900 border-2 border-indigo-500 flex items-center justify-center">
+                    <div class="w-2.5 h-2.5 bg-indigo-500 rounded-full"></div>
+                </div>
+                
+                <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-y-1 mb-5">
+                    <div>
+                        <div class="font-semibold text-2xl tracking-tight">Technical Logic Auditor &amp; Vulnerability Analyst</div>
+                        <div class="text-zinc-400">Independent Technical Contracts &amp; Vulnerability Research Platforms</div>
+                    </div>
+                    <div class="text-sm font-medium text-zinc-400 md:text-right whitespace-nowrap pt-1">Jan 2025 – Present</div>
+                </div>
+                
+                <div class="grid gap-y-3 text-[15px] text-zinc-300 max-w-3xl">
+                    <div class="flex gap-x-3"><span class="text-indigo-400 mt-1.5">•</span> Isolated edge-case logical vulnerabilities and systemic semantic anomalies within complex multi-turn informational outputs, producing comprehensive, evidence-backed validation documentation.</div>
+                    <div class="flex gap-x-3"><span class="text-indigo-400 mt-1.5">•</span> Executed adversarial prompt engineering and jailbreak threat simulations to stress-test system guardrails, identifying edge-case boundary failures and logic gaps.</div>
+                    <div class="flex gap-x-3"><span class="text-indigo-400 mt-1.5">•</span> Conducted rigorous constraint validation and state tracking across intricate, multi-step execution graphs, ensuring complete adherence to multi-layered deterministic rubrics.</div>
+                    <div class="flex gap-x-3"><span class="text-indigo-400 mt-1.5">•</span> Formulated high-density vulnerability reports and structured text data matrices for submission to premium bounty platforms like HackenProof, maintaining a zero-miss precision index.</div>
+                    <div class="flex gap-x-3"><span class="text-indigo-400 mt-1.5">•</span> Diagnosed and resolved network-level interface anomalies, optimizing mainnet and testnet RPC node connectivity through structured HTTP method auditing and parallelization scripts.</div>
+                </div>
+            </div>
+            
+            <!-- Job 2 -->
+            <div class="timeline-item pl-12 md:pl-16">
+                <div class="timeline-dot absolute left-[13px] md:left-[17px] top-1.5 w-6 h-6 rounded-full bg-zinc-900 border-2 border-violet-500 flex items-center justify-center">
+                    <div class="w-2.5 h-2.5 bg-violet-500 rounded-full"></div>
+                </div>
+                
+                <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-y-1 mb-5">
+                    <div>
+                        <div class="font-semibold text-2xl tracking-tight">Data Extraction &amp; Hybrid Automation Specialist</div>
+                        <div class="text-zinc-400">Freelance Technical Deployments</div>
+                    </div>
+                    <div class="text-sm font-medium text-zinc-400 md:text-right whitespace-nowrap pt-1">Mar 2023 – Dec 2024</div>
+                </div>
+                
+                <div class="grid gap-y-3 text-[15px] text-zinc-300 max-w-3xl">
+                    <div class="flex gap-x-3"><span class="text-violet-400 mt-1.5">•</span> Engineered resilient Python data-extraction scripts utilizing BeautifulSoup and Selenium to navigate hierarchical DOM structures, dynamic AJAX calls, and infinite-scroll page architectures.</div>
+                    <div class="flex gap-x-3"><span class="text-violet-400 mt-1.5">•</span> Orchestrated hybrid automated data cleaning workflows, linking open-source LLM pipelines to normalize, parse, and clean unstructured web data into validated, high-fidelity JSON and CSV outputs.</div>
+                    <div class="flex gap-x-3"><span class="text-violet-400 mt-1.5">•</span> Designed proxy-rotation protocols and custom rate-limiting algorithms to maintain stability against layout drift and anti-scraping firewalls across archived enterprise targets.</div>
+                    <div class="flex gap-x-3"><span class="text-violet-400 mt-1.5">•</span> Enforced strict data quality standards by embedding cross-source consistency checks and validation metrics, <span class="font-semibold text-white">eliminating downstream tokenization errors by 28%</span>.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="max-w-screen-2xl mx-auto px-8 md:px-12 lg:px-16 py-20 border-b border-white/10">
+        <div class="max-w-4xl mb-12">
+            <div class="uppercase tracking-[2px] text-xs font-semibold text-indigo-400 mb-2">ACADEMIC BACKGROUND</div>
+            <h2 class="section-header tracking-tighter">Education</h2>
+        </div>
+        
+        <div class="max-w-4xl grid gap-8">
+            <!-- MSc -->
+            <div class="glass border border-white/10 rounded-3xl p-8 md:p-10">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-y-2 mb-5">
+                    <div>
+                        <div class="font-semibold text-2xl tracking-tight">Master of Science in Cybersecurity</div>
+                        <div class="text-lg text-zinc-300">Birmingham University — Birmingham, UK</div>
+                    </div>
+                    <div class="text-sm px-4 py-1.5 rounded-full border border-white/10 text-zinc-400 w-fit">Jan 2026 – Present</div>
+                </div>
+                
+                <div class="space-y-4 text-[15px]">
+                    <div>
+                        <span class="font-medium text-white">Core Focus:</span> 
+                        <span class="text-zinc-300">Advanced Computational Systems, Adversarial Threat Modeling, and Strict Policy Compliance Auditing.</span>
+                    </div>
+                    <div>
+                        <span class="font-medium text-white">Key Competencies:</span> 
+                        <span class="text-zinc-300">Actively trained in translating dense systemic logic and cryptographic protocols into highly structured, objective validation metrics.</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- BSc -->
+            <div class="glass border border-white/10 rounded-3xl p-8 md:p-10">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-y-2 mb-5">
+                    <div>
+                        <div class="font-semibold text-2xl tracking-tight">Bachelor of Science in Computer Science / Information Technology</div>
+                        <div class="text-lg text-zinc-300">University of the People — Pasadena, CA (Remote)</div>
+                    </div>
+                    <div class="text-sm px-4 py-1.5 rounded-full border border-white/10 text-zinc-400 w-fit">2020 – 2025</div>
+                </div>
+                
+                <div class="space-y-4 text-[15px]">
+                    <div>
+                        <span class="font-medium text-white">Core Focus:</span> 
+                        <span class="text-zinc-300">Computational Logic, Discrete Data Structures, and Quantitative Technical Data Analysis.</span>
+                    </div>
+                    <div>
+                        <span class="font-medium text-white">Key Competencies:</span> 
+                        <span class="text-zinc-300">Developed a meticulous zero-miss quality assurance mindset, specializing in structural reverse-engineering and absolute constraint verification under time-sensitive execution parameters.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA -->
+    <section id="contact" class="max-w-screen-2xl mx-auto px-8 md:px-12 lg:px-16 py-20">
+        <div class="max-w-3xl mx-auto text-center">
+            <div class="uppercase tracking-[2px] text-xs font-semibold text-indigo-400 mb-3">NEXT STEP</div>
+            <h2 class="section-header tracking-tighter mb-4">Let's build robust AI systems together.</h2>
+            <p class="text-xl text-zinc-400 max-w-md mx-auto">Available for independent contracts, adversarial red-teaming engagements, and high-stakes alignment validation work.</p>
+            
+            <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-2xl mx-auto">
+                <!-- Email -->
+                <div onclick="copyToClipboard('ukwabosco@gmail.com', this)" 
+                     class="group cursor-pointer glass border border-white/10 hover:border-indigo-500/40 transition-all rounded-3xl p-6 text-left">
+                    <div class="flex items-center justify-between mb-4">
+                        <i class="fa-solid fa-envelope text-2xl text-indigo-400"></i>
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/5 group-hover:bg-indigo-500/10 transition-colors">COPY</span>
+                    </div>
+                    <div class="font-mono text-sm break-all">ukwabosco@gmail.com</div>
+                    <div class="text-xs text-zinc-500 mt-1">Primary contact</div>
+                </div>
+                
+                <!-- Phone -->
+                <div onclick="copyToClipboard('+46 735805401', this)" 
+                     class="group cursor-pointer glass border border-white/10 hover:border-indigo-500/40 transition-all rounded-3xl p-6 text-left">
+                    <div class="flex items-center justify-between mb-4">
+                        <i class="fa-solid fa-phone text-2xl text-indigo-400"></i>
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/5 group-hover:bg-indigo-500/10 transition-colors">COPY</span>
+                    </div>
+                    <div class="font-mono text-sm">+46 735805401</div>
+                    <div class="text-xs text-zinc-500 mt-1">Sweden / EMEA</div>
+                </div>
+                
+                <!-- GitHub -->
+                <a href="https://github.com/ukwabosco" target="_blank" 
+                   class="group glass border border-white/10 hover:border-indigo-500/40 transition-all rounded-3xl p-6 text-left flex flex-col justify-between">
+                    <div class="flex items-center justify-between mb-4">
+                        <i class="fa-brands fa-github text-2xl text-indigo-400"></i>
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/5 group-hover:bg-indigo-500/10 transition-colors">VIEW</span>
+                    </div>
+                    <div>
+                        <div class="font-mono text-sm">github.com/ukwabosco</div>
+                        <div class="text-xs text-zinc-500 mt-1">Technical portfolio &amp; research</div>
+                    </div>
+                </a>
+            </div>
+            
+            <div class="mt-10 text-xs text-zinc-500">
+                Open to selective high-impact opportunities in AI alignment, red teaming, and systems verification.
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-white/10 py-8">
+        <div class="max-w-screen-2xl mx-auto px-8 md:px-12 lg:px-16 text-xs text-zinc-500 flex flex-col md:flex-row items-center justify-between gap-y-2">
+            <div>© 2026 UKWA ZIKORA. All rights reserved.</div>
+            <div class="flex items-center gap-x-5">
+                <div>Sweden-based • Global delivery</div>
+                <div class="hidden md:block">•</div>
+                <div>Built with precision</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tailwind script
+        function initTailwind() {
+            document.documentElement.style.setProperty('--accent', '#6366f1');
+            
+            tailwind.config = {
+                theme: {
+                    extend: {
+                        fontFamily: {
+                            'display': ['Space Grotesk', 'Inter', 'system-ui', 'sans-serif']
+                        }
+                    }
+                }
+            };
+        }
+        
+        // Navbar scroll effect
+        function initNavbar() {
+            const navbar = document.getElementById('navbar');
+            
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('nav-scrolled', 'shadow-xl', 'shadow-black/30');
+                } else {
+                    navbar.classList.remove('nav-scrolled', 'shadow-xl', 'shadow-black/30');
+                }
+            });
+            
+            // Active nav highlighting (simple)
+            const sections = ['about', 'skills', 'experience', 'education', 'contact'];
+            const navLinks = document.querySelectorAll('nav a[href^="#"]');
+            
+            window.addEventListener('scroll', () => {
+                let current = '';
+                sections.forEach(sectionId => {
+                    const section = document.getElementById(sectionId);
+                    if (section) {
+                        const sectionTop = section.getBoundingClientRect().top;
+                        if (sectionTop <= 180) {
+                            current = sectionId;
+                        }
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('nav-active', 'text-white');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('nav-active', 'text-white');
+                    }
+                });
+            });
+        }
+        
+        // Copy to clipboard
+        function copyToClipboard(text, element) {
+            navigator.clipboard.writeText(text).then(() => {
+                const originalText = element.querySelector('span').innerHTML;
+                const span = element.querySelector('span');
+                span.innerHTML = 'COPIED!';
+                span.style.color = '#6366f1';
+                
+                setTimeout(() => {
+                    span.innerHTML = originalText;
+                    span.style.color = '';
+                }, 1800);
+            }).catch(() => {
+                // Fallback
+                const input = document.createElement('input');
+                input.value = text;
+                document.body.appendChild(input);
+                input.select();
+                document.execCommand('copy');
+                document.body.removeChild(input);
+                
+                const span = element.querySelector('span');
+                const orig = span.innerHTML;
+                span.innerHTML = 'COPIED!';
+                setTimeout(() => span.innerHTML = orig, 1600);
+            });
+        }
+        
+        // Download resume (simulated - in real would link to hosted PDF)
+        function downloadResume() {
+            const btns = document.querySelectorAll('button[onclick*="downloadResume"]');
+            btns.forEach(b => {
+                const origText = b.innerHTML;
+                b.innerHTML = `<i class="fa-solid fa-check mr-2"></i> Preparing...`;
+                b.disabled = true;
+                
+                setTimeout(() => {
+                    // In production, this would trigger actual PDF download
+                    // For now we show a helpful message
+                    alert("Thank you! In a production deployment, this would download the full professional resume PDF. The complete resume is also available via direct request to ukwabosco@gmail.com.");
+                    
+                    b.innerHTML = origText;
+                    b.disabled = false;
+                }, 850);
+            });
+        }
+        
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const btn = document.getElementById('mobile-menu-btn');
+            
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                btn.innerHTML = '<i class="fa-solid fa-times text-2xl"></i>';
+            } else {
+                menu.classList.add('hidden');
+                btn.innerHTML = '<i class="fa-solid fa-bars text-xl"></i>';
+            }
+        }
+        
+        // Keyboard support
+        function initKeyboard() {
+            document.addEventListener('keydown', function(e) {
+                if (e.key === '/' && document.activeElement.tagName === 'BODY') {
+                    e.preventDefault();
+                    const contact = document.getElementById('contact');
+                    contact.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            });
+            
+            // Easter egg: press 'a' for alignment focus
+            let keys = '';
+            document.addEventListener('keypress', function(e) {
+                keys += e.key.toLowerCase();
+                if (keys.length > 5) keys = keys.slice(-5);
+                if (keys === 'align') {
+                    const skills = document.getElementById('skills');
+                    skills.style.transitionDuration = '400ms';
+                    skills.style.boxShadow = '0 0 0 1px rgb(99 102 241 / 0.6), 0 0 40px rgb(99 102 241 / 0.15)';
+                    setTimeout(() => {
+                        skills.style.boxShadow = '';
+                    }, 1400);
+                    keys = '';
+                }
+            });
+        }
+        
+        // Initialize everything
+        function initializePortfolio() {
+            initTailwind();
+            initNavbar();
+            initKeyboard();
+            
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        e.preventDefault();
+                        const navHeight = 80;
+                        const elementPosition = target.getBoundingClientRect().top;
+                        const offsetPosition = elementPosition + window.pageYOffset - navHeight;
+                        
+                        window.scrollTo({
+                            top: offsetPosition,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Subtle console message for fellow engineers
+            console.log('%c[Portfolio] UKWA ZIKORA • LLM Alignment Specialist. Built with precision.', 'color:#3f3f46; font-size:9px');
+        }
+        
+        // Boot
+        window.onload = initializePortfolio;
+    </script>
+</body>
+</html>
